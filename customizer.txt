@@ -1,0 +1,4 @@
+version=1.1.3
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.1.3/PG3DCustomizer.exe
+sha256=5ae86a91eaac3d5e7d3120efe8a6edd6ca95a8e62fcf8674e830ccbe2e996927
+notes=Fixed tracers and lasers, and the app can now update itself.
