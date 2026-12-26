@@ -1,0 +1,4 @@
+version=4.0.1
+url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.0.1/PG3DOptimizer.exe
+sha256=78bc589f2cd64579ffee0e797cc46d15103ff4123e4cdafb642d2a5c30fdb2f3
+notes=The app can now update itself.
