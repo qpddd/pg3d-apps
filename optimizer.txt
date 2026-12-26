@@ -1,4 +1,4 @@
-version=4.0.1
-url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.0.1/PG3DOptimizer.exe
-sha256=78bc589f2cd64579ffee0e797cc46d15103ff4123e4cdafb642d2a5c30fdb2f3
-notes=The app can now update itself.
+version=4.0.3
+url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.0.3/PG3DOptimizer.exe
+sha256=0a4e0c52eabab6b675c6d79e01603a2bb0d4f83c06830ca715934f053d766f10
+notes=fixed 1% lows further and more fps stability
