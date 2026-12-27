@@ -1,4 +1,4 @@
-version=1.1.6
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.1.6/PG3DCustomizer.exe
-sha256=8b0e26621cb92d50d5af00b570cb59c1c46bb30456b784a5af29b92173e3b599
-notes=fixed whatever rip sent me
+version=1.1.8
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.1.8/PG3DCustomizer.exe
+sha256=0e82c8306818193b4b77a1dd3512dbe1bc545038128dd6dde37ed581668cc007
+notes=Hit effects are in each gun's profile now (Guns > Profiles). A gun only lists its own, by name: Shadow Spell explosion, Thunderer beam...
