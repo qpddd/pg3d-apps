@@ -1,4 +1,4 @@
-version=1.1.8
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.1.8/PG3DCustomizer.exe
-sha256=0e82c8306818193b4b77a1dd3512dbe1bc545038128dd6dde37ed581668cc007
-notes=Hit effects are in each gun's profile now (Guns > Profiles). A gun only lists its own, by name: Shadow Spell explosion, Thunderer beam...
+version=1.1.9
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.1.9/PG3DCustomizer.exe
+sha256=93da38e98e6c584552f637d4a07e365db1bc823d680312e176c9907df6d7f79a
+notes=Guns > Profiles lists every weapon skin the game has, like Laser Bouncer Emperor, also the ones you haven't seen in game yet. Their...
