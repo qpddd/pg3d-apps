@@ -1,4 +1,4 @@
-version=1.1.9
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.1.9/PG3DCustomizer.exe
-sha256=93da38e98e6c584552f637d4a07e365db1bc823d680312e176c9907df6d7f79a
-notes=Guns > Profiles lists every weapon skin the game has, like Laser Bouncer Emperor, also the ones you haven't seen in game yet. Their...
+version=1.2.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.2.0/PG3DCustomizer.exe
+sha256=d346ae251b75bd0a88da2c209a0c27203f0c47cccc494dd3fc17f113d6e32683
+notes=You can change the colour of what a gun shoots, like rockets, grenades and arrows, with its trail: Guns > Profiles, Projectile. Only the...
