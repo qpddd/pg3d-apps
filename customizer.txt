@@ -1,4 +1,4 @@
-version=1.1.4
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.1.4/PG3DCustomizer.exe
-sha256=7f49b9d00fe42091748424ad5341c28e7e3434438a478658faa0853ebbf1ec66
-notes=tracers with inev and ulti have been fixed
+version=1.1.6
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.1.6/PG3DCustomizer.exe
+sha256=8b0e26621cb92d50d5af00b570cb59c1c46bb30456b784a5af29b92173e3b599
+notes=fixed whatever rip sent me
