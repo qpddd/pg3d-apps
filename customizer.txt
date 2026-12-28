@@ -1,4 +1,4 @@
-version=1.4.0
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.4.0/PG3DCustomizer.exe
-sha256=24817d2c5c3c7903d2fd1176c5e73229d407525177abb97f8072cea23907904c
-notes=Every gun and skin in the game is in the app now, with its pictures and effects. No more holding each one and pressing F9. They come from...
+version=1.4.1
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.4.1/PG3DCustomizer.exe
+sha256=96ed814df78115a88250b9dba1dae50edfb7457b412555c3da1756aa2bd074bb
+notes=A picture in the place of an effect part can spin like a wheel now, not only twirl like a coin: Guns > Profiles, Replace an effect part...
