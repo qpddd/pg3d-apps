@@ -1,4 +1,4 @@
-version=4.1.0
-url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.1.0/PG3DOptimizer.exe
-sha256=994fa48e6f2ec1ea15855384906ac4fdd3f23272835c9f5d8f26f99b4335742f
-notes=keys
+version=4.2.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.2.0/PG3DOptimizer.exe
+sha256=ebfc85f8fb414393b85c03bf9dac6043020f749298a86c9c4c62cb1ef401283e
+notes=New: a wider view (FOV) for private games with a password, on the Map effects page. Off until you switch it on. In the game F6 switches...
