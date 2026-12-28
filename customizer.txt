@@ -1,4 +1,4 @@
-version=1.3.1
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.3.1/PG3DCustomizer.exe
-sha256=0b3f91686ad06e9a652f1c2b5ebe33250ce9b8ee19cbcc6fb3414288ec4973da
-notes=The Snow map makeover from the 1.3.0 test version is gone again. Everything else is as in 1.2.0.
+version=1.4.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.4.0/PG3DCustomizer.exe
+sha256=24817d2c5c3c7903d2fd1176c5e73229d407525177abb97f8072cea23907904c
+notes=Every gun and skin in the game is in the app now, with its pictures and effects. No more holding each one and pressing F9. They come from...
