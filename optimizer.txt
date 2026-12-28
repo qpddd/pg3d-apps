@@ -1,4 +1,4 @@
-version=4.0.5
-url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.0.5/PG3DOptimizer.exe
-sha256=782986994c29aaa788fd49c32f6ed6c3e8d56d270f40bf16b2a537f725d2cbd4
-notes=The nuke on Nuclear City is gone, with its sound and the dust it blew over the map. It cost about 400 FPS while it burned. Switch: Map...
+version=4.0.6
+url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.0.6/PG3DOptimizer.exe
+sha256=f6d1fceaf5d636b8ebc2bc5a684884e5419058df20a72dbe5947b989daa07d89
+notes=No more grass, on every map. Lawns, bushes and trees stay. Switch: Map effects, Remove the grass. The sand that blew over the ground on...
