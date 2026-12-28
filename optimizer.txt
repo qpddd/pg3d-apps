@@ -1,4 +1,4 @@
-version=4.0.6
-url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.0.6/PG3DOptimizer.exe
-sha256=f6d1fceaf5d636b8ebc2bc5a684884e5419058df20a72dbe5947b989daa07d89
-notes=No more grass, on every map. Lawns, bushes and trees stay. Switch: Map effects, Remove the grass. The sand that blew over the ground on...
+version=4.1.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.1.0/PG3DOptimizer.exe
+sha256=994fa48e6f2ec1ea15855384906ac4fdd3f23272835c9f5d8f26f99b4335742f
+notes=keys
