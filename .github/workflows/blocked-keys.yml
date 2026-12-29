@@ -1,0 +1,33 @@
+# Copies the list of blocked key numbers from the key panel to blocked.txt, where the apps look. The panel itself has no access to this repo.
+name: Blocked keys
+on:
+  schedule:
+    - cron: '3-53/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: blocked-keys
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the list
+        env:
+          PANEL: ${{ secrets.KEY_PANEL }}
+        run: |
+          set -eu
+          if [ -z "$PANEL" ]; then echo "The panel's address isn't set yet (secret KEY_PANEL)."; exit 0; fi
+          # A failed or odd answer leaves the old list in place.
+          got=$(curl --silent --show-error --max-time 30 --retry 3 --write-out '%{http_code}' "${PANEL%/}/blocked.txt" -o "$RUNNER_TEMP/new.txt")
+          if [ "$got" = 503 ]; then echo "The panel has no keys loaded yet."; exit 0; fi
+          if [ "$got" != 200 ]; then echo "The panel answered $got."; exit 1; fi
+          if grep -vE '^([A-Z2-7]{8})?$' "$RUNNER_TEMP/new.txt"; then echo "That isn't a list of key numbers."; exit 1; fi
+          if cmp -s "$RUNNER_TEMP/new.txt" blocked.txt; then echo "Nothing new."; exit 0; fi
+          cp "$RUNNER_TEMP/new.txt" blocked.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blocked.txt
+          git commit -m "Update blocked keys"
+          git push || { git pull --rebase; git push; }
