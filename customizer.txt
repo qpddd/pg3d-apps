@@ -1,4 +1,4 @@
-version=1.5.1
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.5.1/PG3DCustomizer.exe
-sha256=97deae11b6025e805608d78982257d1865eced5648350e94765399f4e2e116fb
-notes=Guns > Skin files is fast now. The search answers as you type, the list is there almost right away, and scrolling and clicking through...
+version=1.5.2
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.5.2/PG3DCustomizer.exe
+sha256=434e327a6383ffb9d72467912eb0d96377120d2bf440bf1cd27bb88594fa0a4d
+notes=Guns > Recolour: Apply on a loadout works again. It gives the colours to every skin of the guns in it. New guns load reliably after a...
