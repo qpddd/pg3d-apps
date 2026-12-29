@@ -1,4 +1,4 @@
-version=1.5.0
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.5.0/PG3DCustomizer.exe
-sha256=b185944cd0d2496e6da645665ab5302d86036afc995ab7e944faa290f1e3d97c
-notes=keys
+version=1.5.1
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.5.1/PG3DCustomizer.exe
+sha256=97deae11b6025e805608d78982257d1865eced5648350e94765399f4e2e116fb
+notes=Guns > Skin files is fast now. The search answers as you type, the list is there almost right away, and scrolling and clicking through...
