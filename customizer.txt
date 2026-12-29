@@ -1,4 +1,4 @@
-version=1.5.2
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.5.2/PG3DCustomizer.exe
-sha256=434e327a6383ffb9d72467912eb0d96377120d2bf440bf1cd27bb88594fa0a4d
-notes=Guns > Recolour: Apply on a loadout works again. It gives the colours to every skin of the guns in it. New guns load reliably after a...
+version=1.7.1
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.7.1/PG3DCustomizer.exe
+sha256=ade8c91013db933f36f7362fe490665cfc919bd20bae50ae9609b3a3ce16627b
+notes=Every gun has its shoot sound in the sound list now, Bloody Mercenary too. Before, 683 guns had none: the game keeps long shots packed...
