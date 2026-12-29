@@ -1,4 +1,4 @@
-version=4.2.0
-url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.2.0/PG3DOptimizer.exe
-sha256=ebfc85f8fb414393b85c03bf9dac6043020f749298a86c9c4c62cb1ef401283e
-notes=New: a wider view (FOV) for private games with a password, on the Map effects page. Off until you switch it on. In the game F6 switches...
+version=4.3.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.3.0/PG3DOptimizer.exe
+sha256=db187643d2a7ca44398446076c125e137852efad2b6449666ac1b75f1be8679d
+notes=New: Its own processor core, on the FPS page. In matches the game gets high priority and a processor core for its main work. Gave about...
