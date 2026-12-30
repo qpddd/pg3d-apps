@@ -1,4 +1,4 @@
-version=1.7.1
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.7.1/PG3DCustomizer.exe
-sha256=ade8c91013db933f36f7362fe490665cfc919bd20bae50ae9609b3a3ce16627b
-notes=Every gun has its shoot sound in the sound list now, Bloody Mercenary too. Before, 683 guns had none: the game keeps long shots packed...
+version=1.8.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.8.0/PG3DCustomizer.exe
+sha256=52b3481c4a08b91b357cd5a7922d666a765d61841f1168d1bc1a00ffceec1cfe
+notes=Your HUD layout, button sizes and hidden key labels show as soon as you're in a match, not seconds later. Parts you took off the Hypno...
