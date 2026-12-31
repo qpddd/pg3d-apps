@@ -1,4 +1,4 @@
-version=1.8.0
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.8.0/PG3DCustomizer.exe
-sha256=52b3481c4a08b91b357cd5a7922d666a765d61841f1168d1bc1a00ffceec1cfe
-notes=Your HUD layout, button sizes and hidden key labels show as soon as you're in a match, not seconds later. Parts you took off the Hypno...
+version=1.9.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.9.0/PG3DCustomizer.exe
+sha256=e94c6d271ff4e4219996caaea2ed3d136669f85eb85221dcfdf3e809070fdd70
+notes=HUD changes also show in the polygon. The weapon slots and other parts you moved in HUD layout no longer wander off or slide out of the...
