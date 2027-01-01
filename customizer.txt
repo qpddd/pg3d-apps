@@ -1,4 +1,4 @@
-version=1.12.1
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.12.1/PG3DCustomizer.exe
-sha256=a05db4e8bed4fad3bc13f41c29b4714845fae96ff42209f4109bdb6fc8c07d6b
-notes=Fixed: the weapon bar and other parts you moved in HUD layout no longer jump, drift or shrink by themselves. The game now never sees your...
+version=1.13.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.13.0/PG3DCustomizer.exe
+sha256=89292ddba9a68a90372d77dd789d3285bed3b8ad8304d650d8ab5a4864f86a30
+notes=Guns > Profiles has a new layout. The search is on the left, and next to it are your tabs. Below the tabs is one wide block with the...
