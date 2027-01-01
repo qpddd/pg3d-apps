@@ -1,4 +1,4 @@
-version=1.10.1
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.10.1/PG3DCustomizer.exe
-sha256=0a8921081b148f8cbbf912c0f2c6f6716f39289c032b0a0755178be3d9246310
-notes=Skins in the armoury can be favourites too: character skins and weapon skins. They have the star and the Favourites button that guns and...
+version=1.11.1
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.11.1/PG3DCustomizer.exe
+sha256=f4e4dd6a1761bdc861e5c0e6e8563278f24c195d4bc91b68525a0793ed646c2a
+notes=Fixed: your own font for the texts in the game (HUD & menus > Text in the game) works now. Before, the game could not use any font you...
