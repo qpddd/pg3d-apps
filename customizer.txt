@@ -1,4 +1,4 @@
-version=1.11.1
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.11.1/PG3DCustomizer.exe
-sha256=f4e4dd6a1761bdc861e5c0e6e8563278f24c195d4bc91b68525a0793ed646c2a
-notes=Fixed: your own font for the texts in the game (HUD & menus > Text in the game) works now. Before, the game could not use any font you...
+version=1.12.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.12.0/PG3DCustomizer.exe
+sha256=80cde8365939b5e387173a45b33f6fe93d4a2e0de81be3840ea8e5739f26910e
+notes=Guns > Profiles has a new layout: search, your weapons and all your profiles on the left, and everything you can change on the right...
