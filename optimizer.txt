@@ -1,4 +1,4 @@
-version=4.3.0
-url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.3.0/PG3DOptimizer.exe
-sha256=db187643d2a7ca44398446076c125e137852efad2b6449666ac1b75f1be8679d
-notes=New: Its own processor core, on the FPS page. In matches the game gets high priority and a processor core for its main work. Gave about...
+version=4.4.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/optimizer-4.4.0/PG3DOptimizer.exe
+sha256=1cb5972ea89e8ef754e8a23ee02abb65196d53e4af4c42f0ffa28689efa94f4d
+notes=New: Automatic, on the Home page. The app looks at the processor and graphics card of the PC and sets what is fastest by itself:...
