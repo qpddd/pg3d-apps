@@ -1,4 +1,4 @@
-version=1.10.0
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.10.0/PG3DCustomizer.exe
-sha256=9f952d7976faff9effcb0f67856b1eb6f1c637a6efe6335cbb741aee150c1e7c
-notes=Chat translation: messages in another language get an English line that also says who wrote it. In a match it's next to the message, in...
+version=1.10.1
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.10.1/PG3DCustomizer.exe
+sha256=0a8921081b148f8cbbf912c0f2c6f6716f39289c032b0a0755178be3d9246310
+notes=Skins in the armoury can be favourites too: character skins and weapon skins. They have the star and the Favourites button that guns and...
