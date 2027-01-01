@@ -1,4 +1,4 @@
-version=1.9.0
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.9.0/PG3DCustomizer.exe
-sha256=e94c6d271ff4e4219996caaea2ed3d136669f85eb85221dcfdf3e809070fdd70
-notes=HUD changes also show in the polygon. The weapon slots and other parts you moved in HUD layout no longer wander off or slide out of the...
+version=1.10.0
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.10.0/PG3DCustomizer.exe
+sha256=9f952d7976faff9effcb0f67856b1eb6f1c637a6efe6335cbb741aee150c1e7c
+notes=Chat translation: messages in another language get an English line that also says who wrote it. In a match it's next to the message, in...
