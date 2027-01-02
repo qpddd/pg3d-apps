@@ -1,4 +1,4 @@
-version=1.14.0
-url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.14.0/PG3DCustomizer.exe
-sha256=8eea162ee9164d9f45303be2152f8cb33b373a46330e7cf1cd9c3f3759637016
-notes=New: Export and Import on Guns > Profiles. Export saves a profile as one file to send to someone, with everything you added yourself:...
+version=1.14.1
+url=https://github.com/qpddd/pg3d-apps/releases/download/customizer-1.14.1/PG3DCustomizer.exe
+sha256=713f08914244b8457416bcef05ad4734823e4607f84f9ce2fefba1440188e853
+notes=Exported profiles are complete now. They take along glow maps that other skins use too (like the Ultimatum's), replaced effect maps...
